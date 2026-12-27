@@ -1,0 +1,14 @@
+Déposez vos photos ici (format paysage 4:3, extension .jpg en minuscules) avec ces noms :
+brik.jpg
+salade.jpg
+chorba.jpg
+fricasse.jpg
+couscous.jpg
+poisson.jpg
+mloukhia.jpg
+tajine.jpg
+tabouna.jpg
+assida.jpg
+makroudh.jpg
+the.jpg
+citronnade.jpg
