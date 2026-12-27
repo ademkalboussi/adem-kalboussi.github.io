@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#181624">
+  <title>Dar Zitouna | Menu</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="restaurant">
+
+  <nav class="navbar is-dark is-fixed-top" role="navigation" aria-label="navigation principale">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item has-text-weight-bold" href="menu.html">Dar Zitouna</a>
+        <button class="navbar-burger" type="button" aria-label="menu" aria-expanded="false" data-target="main-menu">
+          <span></span><span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="navbar-menu" id="main-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="#carte">La carte</a>
+          <a class="navbar-item" href="#reservation">Réservation</a>
+          <a class="navbar-item" href="index.html">Mon portfolio</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero is-medium hero--restaurant">
+    <div class="hero-body">
+      <div class="container has-text-centered">
+        <h1 class="title is-1 has-text-white">Dar Zitouna</h1>
+        <p class="subtitle has-text-white">Cuisine tunisienne (restaurant fictif)</p>
+        <a class="button is-warning" href="#carte">Découvrir la carte</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="carte">
+      <div class="container">
+        <h2 class="title has-text-centered">Notre carte</h2>
+        <div class="buttons is-centered">
+          <button type="button" class="button is-link js-filter" data-filter="all">Tout</button>
+          <button type="button" class="button js-filter" data-filter="entrees">Entrées</button>
+          <button type="button" class="button js-filter" data-filter="plats">Plats</button>
+          <button type="button" class="button js-filter" data-filter="suites">Suites</button>
+          <button type="button" class="button js-filter" data-filter="desserts">Desserts</button>
+          <button type="button" class="button js-filter" data-filter="boissons">Boissons</button>
+        </div>
+        <div class="menu-group" data-category="entrees">
+          <h3 class="title is-4 menu-group__title">Entrées</h3>
+          <div class="columns is-multiline">
+          <div class="column is-half-tablet is-one-third-desktop menu-item">
+            <article class="card dish-card">
+              <div class="card-image">
+                <figure class="image is-4by3"><img loading="lazy" data-photo="photos/brik.jpg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Brika_tunisia.jpg?width=800" alt="Brik à l'œuf"></figure>
+              </div>
+              <div class="card-content">
+                <h3 class="title is-5">Brik à l'œuf</h3>
+                <p class="subtitle is-6 dish-card__price">6,500 DT</p>
+                <p>Feuille croustillante, œuf, thon et câpres.</p>
+              </div>
+              <footer class="card-footer">
+                <button type="button" class="card-footer-item button is-ghost js-modal-trigger" data-target="modal-brik">Détails</button>
+              </footer>
+            </article>
+          </div>
+          <div class="column is-half-tablet is-one-third-desktop menu-item">
+            <article class="card dish-card">
+              <div class="card-image">
+                <figure class="image is-4by3"><img loading="lazy" data-photo="photos/salade.jpg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Salade_Mechouwya%2C_Tunisie%2C_juin_2021.jpg?width=800" alt="Salade méchouia"></figure>
+              </div>
+              <div class="card-content">
+                <h3 class="title is-5">Salade méchouia</h3>
+                <p class="subtitle is-6 dish-card__price">7,000 DT</p>
+                <p>Poivrons et tomates grillés, huile d'olive.</p>
+              </div>
+              <footer class="card-footer">
+                <button type="button" class="card-footer-item button is-ghost js-modal-trigger" data-target="modal-salade">Détails</button>
+              </footer>
+            </article>
+          </div>
+          <div class="column is-half-tablet is-one-third-desktop menu-item">
+            <article class="card dish-card">
+              <div class="card-image">
+                <figure class="image is-4by3"><img loading="lazy" data-photo="photos/chorba.jpg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Chorba_tunisienne_%D8%B4%D9%88%D8%B1%D8%A8%D8%A9_%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9.jpg?width=800" alt="Chorba frik"></figure>
+              </div>
+              <div class="card-content">
+                <h3 class="title is-5">Chorba frik</h3>
+                <p class="subtitle is-6 dish-card__price">6,000 DT</p>
+                <p>Soupe au blé vert concassé, bien épicée.</p>
+              </div>
+              <footer class="card-footer">
+                <button type="button" class="card-footer-item button is-ghost js-modal-trigger" data-target="modal-chorba">Détails</button>
+              </footer>
+            </article>
+          </div>
+          <div class="column is-half-tablet is-one-third-desktop menu-item">
+            <article class="card dish-card">
+              <div class="card-image">
+                <figure class="image is-4by3"><img loading="lazy" data-photo="photos/fricasse.jpg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Le_fricass%C3%A9.JPG?width=800" alt="Fricassé"></figure>
+              </div>
+              <div class="card-content">
+                <h3 class="title is-5">Fricassé</h3>
+                <p class="subtitle is-6 dish-card__price">4,500 DT</p>
+                <p>Petit pain frit garni à la tunisienne.</p>
+              </div>
+              <footer class="card-footer">
+                <button type="button" class="card-footer-item button is-ghost js-modal-trigger" data-target="modal-fricasse">Détails</button>
+              </footer>
+            </article>
+          </div>
+          </div>
+        </div>
+        <div class="menu-group" data-category="plats">
+          <h3 class="title is-4 menu-group__title">Plats principaux</h3>
+          <div class="columns is-multiline">
+          <div class="column is-half-tablet is-one-third-desktop menu-item">
+            <article class="card dish-card">
+              <div class="card-image">
+                <figure class="image is-4by3"><img loading="lazy" data-photo="photos/couscous.jpg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Couscous_osbane_et_agneau%2C_Tunisie_20200920_134929.jpg?width=800" alt="Couscous à l'agneau"></figure>
+              </div>
+              <div class="card-content">
+                <h3 class="title is-5">Couscous à l'agneau</h3>
+                <p class="subtitle is-6 dish-card__price">22,000 DT</p>
+                <p>Semoule, agneau, légumes et pois chiches.</p>
+              </div>
+              <footer class="card-footer">
+                <button type="button" class="card-footer-item button is-ghost js-modal-trigger" data-target="modal-couscous">Détails</button>
+              </footer>
+            </article>
+          </div>
+          <div class="column is-half-tablet is-one-third-desktop menu-item">
+            <article class="card dish-card">
+              <div class="card-image">
+                <figure class="image is-4by3"><img loading="lazy" data-photo="photos/poisson.jpg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Plated_grilled_fish.jpg?width=800" alt="Poisson grillé"></figure>
+              </div>
+              <div class="card-content">
+                <h3 class="title is-5">Poisson grillé</h3>
+                <p class="subtitle is-6 dish-card__price">28,000 DT</p>
+                <p>Poisson du jour, frites et salade.</p>
+              </div>
+              <footer class="card-footer">
+                <button type="button" class="card-footer-item button is-ghost js-modal-trigger" data-target="modal-poisson">Détails</button>
+              </footer>
+            </article>
+          </div>
+          <div class="column is-half-tablet is-one-third-desktop menu-item">
+            <article class="card dish-card">
+              <div class="card-image">
+                <figure class="image is-4by3"><img loading="lazy" data-photo="photos/mloukhia.jpg" src="https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D9%84%D9%88%D8%AE%D9%8A%D8%A9_%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9.JPG?width=800" alt="Mloukhia"></figure>
+              </div>
+              <div class="card-content">
+                <h3 class="title is-5">Mloukhia</h3>
+                <p class="subtitle is-6 dish-card__price">24,000 DT</p>
+                <p>Sauce à la corète mijotée avec du bœuf.</p>
+              </div>
+              <footer class="card-footer">
+                <button type="button" class="card-footer-item button is-ghost js-modal-trigger" data-target="modal-mloukhia">Détails</button>
+              </footer>
+            </article>
+          </div>
+          </div>
+        </div>
+        <div class="menu-group" data-category="suites">
+          <h3 class="title is-4 menu-group__title">Suites et accompagnements</h3>
+          <div class="columns is-multiline">
+          <div class="column is-half-tablet is-one-third-desktop menu-item">
+            <article class="card dish-card">
+              <div class="card-image">
+                <figure class="image is-4by3"><img loading="lazy" data-photo="photos/tajine.jpg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tajine_Malsouka.jpg?width=800" alt="Tajine tunisien"></figure>
+              </div>
+              <div class="card-content">
+                <h3 class="title is-5">Tajine tunisien</h3>
+                <p class="subtitle is-6 dish-card__price">9,000 DT</p>
+                <p>Gratin aux œufs, poulet et fromage.</p>
+              </div>
+              <footer class="card-footer">
+                <button type="button" class="card-footer-item button is-ghost js-modal-trigger" data-target="modal-tajine">Détails</button>
+              </footer>
+            </article>
+          </div>
+          <div class="column is-half-tablet is-one-third-desktop menu-item">
+            <article class="card dish-card">
+              <div class="card-image">
+                <figure class="image is-4by3"><img loading="lazy" data-photo="photos/tabouna.jpg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tabouna_bread_Kairouan.jpg?width=800" alt="Pain tabouna"></figure>
+              </div>
+              <div class="card-content">
+                <h3 class="title is-5">Pain tabouna</h3>
+                <p class="subtitle is-6 dish-card__price">2,000 DT</p>
+                <p>Pain traditionnel cuit au four en terre.</p>
+              </div>
+              <footer class="card-footer">
+                <button type="button" class="card-footer-item button is-ghost js-modal-trigger" data-target="modal-tabouna">Détails</button>
+              </footer>
+            </article>
+          </div>
+          </div>
+        </div>
+        <div class="menu-group" data-category="desserts">
+          <h3 class="title is-4 menu-group__title">Desserts</h3>
+          <div class="columns is-multiline">
+          <div class="column is-half-tablet is-one-third-desktop menu-item">
+            <article class="card dish-card">
+              <div class="card-image">
+                <figure class="image is-4by3"><img loading="lazy" data-photo="photos/assida.jpg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Assidat_zgougou.jpg?width=800" alt="Assidat zgougou"></figure>
+              </div>
+              <div class="card-content">
+                <h3 class="title is-5">Assidat zgougou</h3>
+                <p class="subtitle is-6 dish-card__price">8,000 DT</p>
+                <p>Crème de pin d'Alep et fruits secs.</p>
+              </div>
+              <footer class="card-footer">
+                <button type="button" class="card-footer-item button is-ghost js-modal-trigger" data-target="modal-assida">Détails</button>
+              </footer>
+            </article>
+          </div>
+          <div class="column is-half-tablet is-one-third-desktop menu-item">
+            <article class="card dish-card">
+              <div class="card-image">
+                <figure class="image is-4by3"><img loading="lazy" data-photo="photos/makroudh.jpg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Makroudh_P%C3%A2tisserie_tunisienne_06.jpg?width=800" alt="Makroudh"></figure>
+              </div>
+              <div class="card-content">
+                <h3 class="title is-5">Makroudh</h3>
+                <p class="subtitle is-6 dish-card__price">7,500 DT</p>
+                <p>Gâteau de semoule aux dattes et au miel.</p>
+              </div>
+              <footer class="card-footer">
+                <button type="button" class="card-footer-item button is-ghost js-modal-trigger" data-target="modal-makroudh">Détails</button>
+              </footer>
+            </article>
+          </div>
+          </div>
+        </div>
+        <div class="menu-group" data-category="boissons">
+          <h3 class="title is-4 menu-group__title">Boissons</h3>
+          <div class="columns is-multiline">
+          <div class="column is-half-tablet is-one-third-desktop menu-item">
+            <article class="card dish-card">
+              <div class="card-image">
+                <figure class="image is-4by3"><img loading="lazy" data-photo="photos/the.jpg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tunisian_Tea_with_pine_nuts.jpg?width=800" alt="Thé aux pignons"></figure>
+              </div>
+              <div class="card-content">
+                <h3 class="title is-5">Thé aux pignons</h3>
+                <p class="subtitle is-6 dish-card__price">5,500 DT</p>
+                <p>Thé à la menthe et pignons.</p>
+              </div>
+              <footer class="card-footer">
+                <button type="button" class="card-footer-item button is-ghost js-modal-trigger" data-target="modal-the">Détails</button>
+              </footer>
+            </article>
+          </div>
+          <div class="column is-half-tablet is-one-third-desktop menu-item">
+            <article class="card dish-card">
+              <div class="card-image">
+                <figure class="image is-4by3"><img loading="lazy" data-photo="photos/citronnade.jpg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Lemonade_pitcher_and_glass.jpg?width=800" alt="Citronnade"></figure>
+              </div>
+              <div class="card-content">
+                <h3 class="title is-5">Citronnade</h3>
+                <p class="subtitle is-6 dish-card__price">5,000 DT</p>
+                <p>Citronnade fraîche maison.</p>
+              </div>
+              <footer class="card-footer">
+                <button type="button" class="card-footer-item button is-ghost js-modal-trigger" data-target="modal-citronnade">Détails</button>
+              </footer>
+            </article>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="reservation">
+      <div class="container">
+        <div class="columns is-centered">
+          <div class="column is-half">
+            <h2 class="title has-text-centered">Réserver une table</h2>
+            <form class="box" id="booking-form">
+              <div class="field">
+                <label class="label" for="name">Nom</label>
+                <div class="control"><input class="input" id="name" type="text" required></div>
+              </div>
+              <div class="field">
+                <label class="label" for="email">E-mail</label>
+                <div class="control"><input class="input" id="email" type="email" required></div>
+              </div>
+              <div class="field">
+                <label class="label" for="date">Date</label>
+                <div class="control"><input class="input" id="date" type="date" required></div>
+              </div>
+              <div class="field">
+                <label class="label" for="time">Heure</label>
+                <div class="control"><input class="input" id="time" type="time" min="12:00" max="22:00" required></div>
+                <p class="help">Entre 12h00 et 22h00</p>
+              </div>
+              <div class="field">
+                <label class="label" for="guests">Personnes</label>
+                <div class="control">
+                  <div class="select is-fullwidth">
+                    <select id="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+                  </div>
+                </div>
+              </div>
+              <button class="button is-link is-fullwidth" type="submit">Réserver</button>
+              <p class="notification is-success is-light mt-4 is-hidden" id="booking-message" role="status"></p>
+            </form>
+            <div class="box is-hidden" id="booking-box">
+              <h3 class="title is-5">Mes réservations</h3>
+              <ul id="booking-list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer has-text-centered">
+    <p>&copy; 2026 Dar Zitouna, site de démonstration</p>
+  </footer>
+
+  <div class="modal" id="modal-brik">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Brik à l'œuf</p>
+        <button type="button" class="delete" aria-label="fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Ingrédients : feuille de brik, œuf, thon, persil, câpres. Allergènes : gluten, œuf, poisson.</p>
+        <p class="has-text-weight-bold mt-3">Prix : 6,500 DT</p>
+      </section>
+    </div>
+  </div>
+  <div class="modal" id="modal-salade">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Salade méchouia</p>
+        <button type="button" class="delete" aria-label="fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Ingrédients : poivrons, tomates, ail, huile d'olive, thon, œuf. Allergènes : poisson, œuf.</p>
+        <p class="has-text-weight-bold mt-3">Prix : 7,000 DT</p>
+      </section>
+    </div>
+  </div>
+  <div class="modal" id="modal-couscous">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Couscous à l'agneau</p>
+        <button type="button" class="delete" aria-label="fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Ingrédients : semoule, agneau, carottes, courge, pois chiches, harissa. Allergènes : gluten.</p>
+        <p class="has-text-weight-bold mt-3">Prix : 22,000 DT</p>
+      </section>
+    </div>
+  </div>
+  <div class="modal" id="modal-poisson">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Poisson grillé</p>
+        <button type="button" class="delete" aria-label="fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Ingrédients : poisson du jour, citron, cumin, pommes de terre. Allergènes : poisson.</p>
+        <p class="has-text-weight-bold mt-3">Prix : 28,000 DT</p>
+      </section>
+    </div>
+  </div>
+  <div class="modal" id="modal-assida">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Assidat zgougou</p>
+        <button type="button" class="delete" aria-label="fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Ingrédients : zgougou, lait, sucre, amandes, pistaches. Allergènes : lait, fruits à coque.</p>
+        <p class="has-text-weight-bold mt-3">Prix : 8,000 DT</p>
+      </section>
+    </div>
+  </div>
+  <div class="modal" id="modal-the">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Thé aux pignons</p>
+        <button type="button" class="delete" aria-label="fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Ingrédients : thé vert, menthe, sucre, pignons. Allergènes : fruits à coque.</p>
+        <p class="has-text-weight-bold mt-3">Prix : 5,500 DT</p>
+      </section>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-chorba">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Chorba frik</p>
+        <button type="button" class="delete" aria-label="fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Ingrédients : frik, agneau, tomate, céleri, pois chiches. Allergènes : gluten, céleri.</p>
+        <p class="has-text-weight-bold mt-3">Prix : 6,000 DT</p>
+      </section>
+    </div>
+  </div>
+  <div class="modal" id="modal-fricasse">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Fricassé</p>
+        <button type="button" class="delete" aria-label="fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Ingrédients : pain frit, thon, pomme de terre, œuf, olives, harissa. Allergènes : gluten, poisson, œuf.</p>
+        <p class="has-text-weight-bold mt-3">Prix : 4,500 DT</p>
+      </section>
+    </div>
+  </div>
+  <div class="modal" id="modal-mloukhia">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Mloukhia</p>
+        <button type="button" class="delete" aria-label="fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Ingrédients : poudre de corète, bœuf, huile d'olive, ail, laurier. Servie avec du pain.</p>
+        <p class="has-text-weight-bold mt-3">Prix : 24,000 DT</p>
+      </section>
+    </div>
+  </div>
+  <div class="modal" id="modal-tajine">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Tajine tunisien</p>
+        <button type="button" class="delete" aria-label="fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Ingrédients : œufs, poulet, fromage, persil. Allergènes : œuf, lait.</p>
+        <p class="has-text-weight-bold mt-3">Prix : 9,000 DT</p>
+      </section>
+    </div>
+  </div>
+  <div class="modal" id="modal-tabouna">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Pain tabouna</p>
+        <button type="button" class="delete" aria-label="fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Ingrédients : semoule, farine, levure, sel. Allergènes : gluten.</p>
+        <p class="has-text-weight-bold mt-3">Prix : 2,000 DT</p>
+      </section>
+    </div>
+  </div>
+  <div class="modal" id="modal-makroudh">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Makroudh</p>
+        <button type="button" class="delete" aria-label="fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Ingrédients : semoule, dattes, huile, miel, sésame. Allergènes : gluten, sésame.</p>
+        <p class="has-text-weight-bold mt-3">Prix : 7,500 DT</p>
+      </section>
+    </div>
+  </div>
+  <div class="modal" id="modal-citronnade">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p class="modal-card-title">Citronnade</p>
+        <button type="button" class="delete" aria-label="fermer"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Ingrédients : citron, sucre, eau, fleur d'oranger.</p>
+        <p class="has-text-weight-bold mt-3">Prix : 5,000 DT</p>
+      </section>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
