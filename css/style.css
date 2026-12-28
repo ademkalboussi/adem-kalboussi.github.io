@@ -1,0 +1,158 @@
+/* 1. Variables */
+:root {
+  --color-primary: #3b2f7a;
+  --color-accent: #7a3e1d;
+  --color-alt: #f7f5f2;
+  --navbar-space: 3.25rem;
+}
+
+/* 2. Général */
+html { scroll-behavior: smooth; }
+body { padding-top: var(--navbar-space); }
+section[id] { scroll-margin-top: var(--navbar-space); }
+
+/* 3. Mise en page */
+.hero--portfolio { background: linear-gradient(135deg, var(--color-primary), #6f5bd0); }
+.hero--restaurant {
+  background: linear-gradient(rgb(30 20 10 / 60%), rgb(30 20 10 / 60%)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Couscous_osbane_et_agneau%2C_Tunisie_20200920_134929.jpg?width=1600") center / cover, var(--color-accent);
+}
+.section--alt { background-color: var(--color-alt); }
+
+/* 4. Composants */
+.profile-photo { margin: 0 auto 1.5rem; }
+.timeline-item { border-left: 0.3rem solid var(--color-primary); }
+.dish-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.2s;
+}
+.dish-card .card-content { flex: 1; }
+.dish-card:hover { transform: translateY(-0.25rem); }
+.dish-card__price { color: var(--color-accent); }
+
+/* 5. Adaptation aux grands écrans */
+@media (min-width: 769px) {
+  .hero-body { padding-block: 6rem; }
+}
+
+/* 6. Style moderne */
+body { font-family: "Poppins", sans-serif; }
+h1.title, h2.title, .navbar-brand { font-family: "Playfair Display", serif; }
+h2.title::after {
+  content: "";
+  display: block;
+  width: 4rem;
+  height: 0.25rem;
+  margin: 0.75rem auto 0;
+  border-radius: 1rem;
+  background: linear-gradient(90deg, var(--color-primary), #e0913f);
+}
+.navbar.is-dark { background-color: rgb(24 22 36 / 92%); backdrop-filter: blur(10px); }
+.button { border-radius: 2rem; transition: transform 0.2s, box-shadow 0.2s; }
+.button:hover { transform: translateY(-2px); box-shadow: 0 0.5rem 1rem rgb(0 0 0 / 15%); }
+.box, .card { border-radius: 1.25rem; box-shadow: 0 0.75rem 2rem rgb(40 30 80 / 10%); }
+.card { overflow: hidden; }
+.dish-card, .timeline-item { transition: transform 0.3s, box-shadow 0.3s; }
+.dish-card:hover { transform: translateY(-0.5rem); box-shadow: 0 1.25rem 2.5rem rgb(40 30 80 / 20%); }
+.timeline-item:hover { transform: translateX(0.4rem); }
+.card-image img { object-fit: cover; transition: transform 0.5s; }
+.dish-card:hover img { transform: scale(1.08); }
+.card-image figure { overflow: hidden; }
+.skill-card { height: 100%; }
+.project-cover {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  color: #fff;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+.project-cover--1 { background: linear-gradient(135deg, #e0913f, #b23a5b); }
+.project-cover--2 { background: linear-gradient(135deg, #1f7a8c, #3b2f7a); }
+.project-cover--3 { background: linear-gradient(135deg, #3f7d4a, #1f4e5f); }
+.profile-photo img { border: 4px solid #fff; box-shadow: 0 0.75rem 2rem rgb(0 0 0 / 25%); }
+.hero-body .container { animation: appear 0.9s ease both; }
+@keyframes appear {
+  from { opacity: 0; transform: translateY(1.5rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none; transition: none; scroll-behavior: auto; }
+}
+
+/* 7. Design téléphone */
+@media (max-width: 768px) {
+  .section { padding: 2.5rem 1rem; }
+  .hero-body { padding: 2.5rem 1rem; }
+  h1.title.is-1, h1.title.is-2 { font-size: 2rem; }
+  .navbar-menu.is-active {
+    max-height: calc(100vh - var(--navbar-space));
+    overflow-y: auto;
+    background-color: #181624;
+  }
+  .navbar-menu .navbar-item { color: #fff; text-align: center; padding: 0.9rem; }
+  .hero-body .button, #booking-form .button { width: 100%; }
+
+  /* Filtres : une ligne que l'on fait glisser */
+  #carte .buttons { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; }
+  #carte .buttons .button { flex-shrink: 0; }
+
+  /* Plats : photo à gauche, texte à droite */
+  #carte .dish-card {
+    display: grid;
+    grid-template-columns: 38% 1fr;
+  }
+  #carte .card-image figure { height: 100%; padding: 0; }
+  #carte .card-image img { position: absolute; inset: 0; width: 100%; height: 100%; }
+  #carte .card-image { position: relative; }
+  #carte .card-content { padding: 0.9rem; font-size: 0.875rem; }
+  #carte .card-footer { grid-column: 1 / -1; }
+}
+
+/* 8. Titres des catégories */
+.menu-group { margin-bottom: 2.5rem; }
+.menu-group__title { border-bottom: 2px solid var(--color-accent); padding-bottom: 0.5rem; }
+
+/* 9. Restaurant gastronomique */
+.restaurant {
+  --color-gold: #c9a45c;
+  --color-night: #12100e;
+  --color-panel: #1c1916;
+  --color-text: #e8e0d2;
+  --color-accent: #6b5121;
+  background-color: var(--color-night);
+  color: var(--color-text);
+}
+.restaurant .section--alt, .restaurant .footer { background-color: var(--color-night); color: var(--color-text); }
+.restaurant .title, .restaurant .subtitle, .restaurant .label, .restaurant .help { color: var(--color-text); }
+.restaurant h3.title { font-family: "Playfair Display", serif; }
+.restaurant .menu-group__title { color: var(--color-gold); border-color: var(--color-gold); text-align: center; }
+.restaurant .navbar.is-dark { border-bottom: 1px solid var(--color-gold); }
+.restaurant h2.title::after { background: var(--color-gold); height: 1px; width: 8rem; }
+.restaurant .card, .restaurant #reservation .box {
+  background-color: var(--color-panel);
+  color: var(--color-text);
+  border: 1px solid rgb(201 164 92 / 35%);
+  border-radius: 0.25rem;
+}
+.restaurant .dish-card__price { color: var(--color-gold); font-weight: 600; }
+.restaurant .card-image img { object-fit: cover; filter: saturate(1.1) contrast(1.05) brightness(0.95); }
+.restaurant .card-footer, .restaurant .card-footer-item { border-color: rgb(201 164 92 / 35%); }
+.restaurant .card-footer-item, .restaurant .card-footer-item:hover { color: var(--color-gold); background: transparent; }
+.restaurant .button:not(.card-footer-item) {
+  background-color: transparent;
+  border: 1px solid var(--color-gold);
+  border-radius: 0;
+  color: var(--color-gold);
+}
+.restaurant .button.is-link:not(.card-footer-item), .restaurant .button.is-warning {
+  background-color: var(--color-gold);
+  color: var(--color-night);
+}
+.restaurant .input, .restaurant .select select {
+  background-color: var(--color-night);
+  border-color: rgb(201 164 92 / 50%);
+  color: var(--color-text);
+  color-scheme: dark;
+}
